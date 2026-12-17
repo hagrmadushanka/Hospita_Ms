@@ -63,7 +63,7 @@ namespace Hospital_MS
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft YaHei UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(25, 129);
+            this.label1.Location = new System.Drawing.Point(355, 80);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(115, 31);
             this.label1.TabIndex = 4;
@@ -82,7 +82,7 @@ namespace Hospital_MS
             // textBox1
             // 
             this.textBox1.BackColor = System.Drawing.Color.SkyBlue;
-            this.textBox1.Location = new System.Drawing.Point(359, 189);
+            this.textBox1.Location = new System.Drawing.Point(376, 189);
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(134, 22);
             this.textBox1.TabIndex = 6;
@@ -100,7 +100,7 @@ namespace Hospital_MS
             // textBox2
             // 
             this.textBox2.BackColor = System.Drawing.Color.SkyBlue;
-            this.textBox2.Location = new System.Drawing.Point(359, 249);
+            this.textBox2.Location = new System.Drawing.Point(376, 249);
             this.textBox2.Name = "textBox2";
             this.textBox2.Size = new System.Drawing.Size(134, 22);
             this.textBox2.TabIndex = 6;
@@ -118,7 +118,7 @@ namespace Hospital_MS
             // textBox3
             // 
             this.textBox3.BackColor = System.Drawing.Color.SkyBlue;
-            this.textBox3.Location = new System.Drawing.Point(359, 311);
+            this.textBox3.Location = new System.Drawing.Point(376, 311);
             this.textBox3.Name = "textBox3";
             this.textBox3.Size = new System.Drawing.Size(134, 22);
             this.textBox3.TabIndex = 6;
@@ -136,7 +136,7 @@ namespace Hospital_MS
             // textBox4
             // 
             this.textBox4.BackColor = System.Drawing.Color.SkyBlue;
-            this.textBox4.Location = new System.Drawing.Point(359, 364);
+            this.textBox4.Location = new System.Drawing.Point(376, 364);
             this.textBox4.Name = "textBox4";
             this.textBox4.Size = new System.Drawing.Size(134, 22);
             this.textBox4.TabIndex = 6;
@@ -255,6 +255,7 @@ namespace Hospital_MS
             // 
             // btnHome
             // 
+            this.btnHome.BackColor = System.Drawing.Color.LightBlue;
             this.btnHome.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnHome.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnHome.ForeColor = System.Drawing.Color.Black;
@@ -263,7 +264,7 @@ namespace Hospital_MS
             this.btnHome.Size = new System.Drawing.Size(123, 50);
             this.btnHome.TabIndex = 9;
             this.btnHome.Text = "HOME";
-            this.btnHome.UseVisualStyleBackColor = true;
+            this.btnHome.UseVisualStyleBackColor = false;
             this.btnHome.Click += new System.EventHandler(this.btnHome_Click);
             // 
             // btnReset
@@ -335,9 +336,9 @@ namespace Hospital_MS
             // pictureBox3
             // 
             this.pictureBox3.Image = global::Hospital_MS.Properties.Resources._516749_200;
-            this.pictureBox3.Location = new System.Drawing.Point(31, 27);
+            this.pictureBox3.Location = new System.Drawing.Point(59, 21);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(90, 90);
+            this.pictureBox3.Size = new System.Drawing.Size(144, 138);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox3.TabIndex = 15;
             this.pictureBox3.TabStop = false;
@@ -346,7 +347,7 @@ namespace Hospital_MS
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.LightBlue;
+            this.BackColor = System.Drawing.Color.LightSkyBlue;
             this.ClientSize = new System.Drawing.Size(1167, 814);
             this.Controls.Add(this.pictureBox3);
             this.Controls.Add(this.btnCross);

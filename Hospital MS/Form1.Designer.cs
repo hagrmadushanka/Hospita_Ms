@@ -47,9 +47,9 @@ namespace Hospital_MS
             this.label1.Font = new System.Drawing.Font("Microsoft YaHei UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(110, 46);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(360, 31);
+            this.label1.Size = new System.Drawing.Size(363, 31);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Hospital Management system";
+            this.label1.Text = "Hospital Management System";
             // 
             // label2
             // 
@@ -124,10 +124,10 @@ namespace Hospital_MS
             this.btnCross.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnCross.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCross.ForeColor = System.Drawing.Color.Black;
-            this.btnCross.Location = new System.Drawing.Point(529, 0);
+            this.btnCross.Location = new System.Drawing.Point(517, 17);
             this.btnCross.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnCross.Name = "btnCross";
-            this.btnCross.Size = new System.Drawing.Size(45, 39);
+            this.btnCross.Size = new System.Drawing.Size(45, 49);
             this.btnCross.TabIndex = 4;
             this.btnCross.Text = "X";
             this.btnCross.UseVisualStyleBackColor = true;
@@ -148,7 +148,7 @@ namespace Hospital_MS
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.SkyBlue;
+            this.BackColor = System.Drawing.Color.LightSkyBlue;
             this.ClientSize = new System.Drawing.Size(577, 686);
             this.Controls.Add(this.btnClear);
             this.Controls.Add(this.btnCross);

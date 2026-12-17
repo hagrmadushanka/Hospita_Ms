@@ -102,6 +102,7 @@ namespace Hospital_MS
             this.label5.Size = new System.Drawing.Size(308, 22);
             this.label5.TabIndex = 2;
             this.label5.Text = "MEDICAL LICENSE NUMBER";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
             // 
             // label6
             // 

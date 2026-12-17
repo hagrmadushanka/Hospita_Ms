@@ -201,5 +201,10 @@ namespace Hospital_MS
         {
 
         }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

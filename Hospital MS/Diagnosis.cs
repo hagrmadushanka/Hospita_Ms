@@ -33,7 +33,7 @@ namespace Hospital_MS
                 SqlCommandBuilder sqlCommandBuilder = new SqlCommandBuilder(sda);
                 var ds = new DataSet();
                 sda.Fill(ds);
-                dataGridView1.DataSource = ds.Tables[0];
+                dgvHistory.DataSource = ds.Tables[0];
                 Con.Close();
 
 
@@ -87,7 +87,9 @@ namespace Hospital_MS
                 else
                 {
                     Con.Open();
-                    string query = "insert into Diagnosis Values(' " + textBox1.Text + "', '" + comboBox1.Text + "','" + textBox2.Text + "','" + textBox3.Text + "', '" + textBox4.Text + "', '" + textBox5.Text + "')";
+                    string query = "insert into Diagnosis (DID, PatientId, PatientName, Symptoms, DiagnosticTest, Medicines) Values('" + textBox1.Text + "', '" + comboBox1.Text + "', '" + textBox2.Text + "', '" + textBox3.Text + "', '" + textBox4.Text + "', '" + textBox5.Text + "')";
+                    // string query = "insert into Diagnosis Values('" + textBox1.Text + "', '" + comboBox1.Text + "','" + textBox2.Text + "','" + textBox3.Text + "', '" + textBox4.Text + "', '" + textBox5.Text + "')";
+                    //string query = "insert into Diagnosis (DID, PatientId, PatientName, Symptoms, DiagnosticTest, Medicines) Values(' " + textBox1.Text + "', '" + comboBox1.Text + "','" + textBox2.Text + "','" + textBox3.Text + "', '" + textBox4.Text + "', '" + textBox5.Text + "')"; 
                     SqlCommand cmd = new SqlCommand(query, Con);
                     cmd.ExecuteNonQuery();
                     Con.Close();
@@ -200,16 +202,16 @@ namespace Hospital_MS
         {
             try
             {
-                textBox1.Text = dataGridView1.SelectedRows[0].Cells[0].Value.ToString();
-                comboBox1.Text = dataGridView1.SelectedRows[0].Cells[1].Value.ToString();
-                textBox2.Text = dataGridView1.SelectedRows[0].Cells[2].Value.ToString();
-                textBox3.Text = dataGridView1.SelectedRows[0].Cells[3].Value.ToString();
-                textBox4.Text = dataGridView1.SelectedRows[0].Cells[4].Value.ToString();
-                textBox5.Text = dataGridView1.SelectedRows[0].Cells[5].Value.ToString();
-                label9.Text =dataGridView1.SelectedRows[0].Cells[2].Value.ToString();
-                label10.Text =dataGridView1.SelectedRows[0].Cells[4].Value.ToString();
-                label11.Text =dataGridView1.SelectedRows[0].Cells[3].Value.ToString();
-                label12.Text =dataGridView1.SelectedRows[0].Cells[5].Value.ToString();
+                textBox1.Text = dgvHistory.SelectedRows[0].Cells[0].Value.ToString();
+                comboBox1.Text = dgvHistory.SelectedRows[0].Cells[1].Value.ToString();
+                textBox2.Text = dgvHistory.SelectedRows[0].Cells[2].Value.ToString();
+                textBox3.Text = dgvHistory.SelectedRows[0].Cells[3].Value.ToString();
+                textBox4.Text = dgvHistory.SelectedRows[0].Cells[4].Value.ToString();
+                textBox5.Text = dgvHistory.SelectedRows[0].Cells[5].Value.ToString();
+                label9.Text =dgvHistory.SelectedRows[0].Cells[2].Value.ToString();
+                label10.Text =dgvHistory.SelectedRows[0].Cells[4].Value.ToString();
+                label11.Text =dgvHistory.SelectedRows[0].Cells[3].Value.ToString();
+                label12.Text =dgvHistory.SelectedRows[0].Cells[5].Value.ToString();
 
 
 
@@ -274,6 +276,31 @@ namespace Hospital_MS
         }
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void label12_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label9_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label11_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label10_Click(object sender, EventArgs e)
         {
 
         }

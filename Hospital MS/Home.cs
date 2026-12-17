@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace Hospital_MS
 {
@@ -83,5 +84,19 @@ namespace Hospital_MS
         {
 
         }
+
+        private void pictureBox6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void HistoryBtn_Click(object sender, EventArgs e)
+        {       
+                PatientHistory obj = new PatientHistory();
+                obj.Show();
+            this.Hide();
+        }
     }
 }
+
+
